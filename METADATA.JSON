@@ -1,0 +1,24 @@
+{
+  "name": "DREEDMYRA TOKEN",
+  "symbol": "DMYRA",
+  "description": "A legacy and family identity token anchored on the Base Network. Part of the F3 Forensic Milestone Protocol.",
+  "image": "ipfs://bafybeiblz4o7beehyxwemo6tvowm5zrm726d76ao7hjqjch2ci2u6epkm4",
+  "attributes": [
+    {
+      "trait_type": "Purpose",
+      "value": "Legacy + Family Identity"
+    },
+    {
+      "trait_type": "Network",
+      "value": "Base"
+    },
+    {
+      "trait_type": "Protocol",
+      "value": "F3 Forensic Milestone"
+    },
+    {
+      "trait_type": "Symbol",
+      "value": "DMYRA"
+    }
+  ]
+}
